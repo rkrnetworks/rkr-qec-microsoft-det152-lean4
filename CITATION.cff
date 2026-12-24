@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+title: "Formal Lean 4 Proof: Code-Capacity Distance d <= 27 for Microsoft Det152 [[912, 6]] 4D Geometric Code"
+message: "If you use these formal proofs, please cite this repository."
+authors:
+  - name: "Ravipati Ajay Kumar, RKR Networks"
+license: MIT
